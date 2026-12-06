@@ -28,3 +28,9 @@ Live at **https://madbullahi.github.io**
 - The last argument is the saved main website page; its project log fills the "Latest from the project" section.
 - The weekly update agent rebuilds and pushes this page along with `index.html`, and republishes its Claude copy (https://claude.ai/artifact/B2whyJisQqDxvVoQFuNpF2). To change the copy or layout, edit the template and rebuild.
 - `404.html` is the site-wide "page not found" page.
+
+## Interactive explainers
+
+- `explainers/daphnia-heart/` is live at **https://madbullahi.github.io/explainers/daphnia-heart/**: a 3D cutaway of a *Daphnia* heart (fill through the ostia, back-to-front squeeze, heart rate following water temperature), made with the [Inkworks](https://github.com/Moh4696/inkworks-skill) skill (MIT; three.js vendored under its own MIT licence). Companion to the "Daphnia, explained" episode 2 reel.
+- Plain static files, no build step. The weekly update agent doesn't touch this folder. The model and its words are in `js/mechanisms/heart.js`; the working project (test, recorders, clip plans) is kept outside this repo.
+- Add `?layout=figure` to the URL for the clean card layout.

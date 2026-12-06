@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a water flea heart beats · Muhammad Abdullahi</title>
+<meta name="description" content="Interactive 3D cutaway of the heart of a water flea (Daphnia): watch it fill through two side valves, squeeze blood to the head, and slow down in cold water.">
+<meta property="og:title" content="How a water flea heart beats">
+<meta property="og:description" content="Interactive 3D cutaway of a Daphnia heart. Step through a beat, and cool the water to slow it down.">
+<meta property="og:image" content="https://madbullahi.github.io/explainers/daphnia-heart/og.png">
+<meta property="og:url" content="https://madbullahi.github.io/explainers/daphnia-heart/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sheet.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<!-- data-mechanism: a file in js/mechanisms/ (override with ?m=). data-layout: sheet | figure (override with ?layout=). -->
+<body data-mechanism="heart" data-layout="sheet">
+  <noscript><p class="nojs">This drawing needs JavaScript to run the 3D model.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // link back to the main site under the intro text (sheet layout) once the page has built
+    (function addHome(n) {
+      const lede = document.querySelector('.lede');
+      if (!lede) { if (n < 100) setTimeout(() => addHome(n + 1), 100); return; }
+      lede.insertAdjacentHTML('beforeend', ' <a href="https://madbullahi.github.io/" style="color:inherit">More from Muhammad Abdullahi</a>.');
+    })(0);
+  </script>
+</body>
+</html>
