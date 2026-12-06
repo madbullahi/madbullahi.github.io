@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a water flea filters water · Muhammad Abdullahi</title>
+<meta name="description" content="Interactive 3D schematic of how a water flea (Daphnia) filters water: leaf-shaped legs suck water through combs so fine that bacteria stay behind, then sweep the catch to the mouth.">
+<meta property="og:title" content="How a water flea filters water">
+<meta property="og:description" content="Interactive 3D schematic of Daphnia filter feeding. Step through a leg beat and watch bacteria caught on the combs.">
+<meta property="og:image" content="https://madbullahi.github.io/explainers/daphnia-filter/og.png">
+<meta property="og:url" content="https://madbullahi.github.io/explainers/daphnia-filter/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sheet.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<!-- data-mechanism: a file in js/mechanisms/ (override with ?m=). data-layout: sheet | figure (override with ?layout=). -->
+<body data-mechanism="filter" data-layout="sheet">
+  <noscript><p class="nojs">This drawing needs JavaScript to run the 3D model.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // link back to the main site under the intro text (sheet layout) once the page has built
+    (function addHome(n) {
+      const lede = document.querySelector('.lede');
+      if (!lede) { if (n < 100) setTimeout(() => addHome(n + 1), 100); return; }
+      lede.insertAdjacentHTML('beforeend', ' <a href="https://madbullahi.github.io/" style="color:inherit">More from Muhammad Abdullahi</a>.');
+    })(0);
+  </script>
+</body>
+</html>

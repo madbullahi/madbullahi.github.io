@@ -33,4 +33,5 @@ Live at **https://madbullahi.github.io**
 
 - `explainers/daphnia-heart/` is live at **https://madbullahi.github.io/explainers/daphnia-heart/**: a 3D cutaway of a *Daphnia* heart (fill through the ostia, back-to-front squeeze, heart rate following water temperature), made with the [Inkworks](https://github.com/Moh4696/inkworks-skill) skill (MIT; three.js vendored under its own MIT licence). Companion to the "Daphnia, explained" episode 2 reel.
 - Plain static files, no build step. The weekly update agent doesn't touch this folder. The model and its words are in `js/mechanisms/heart.js`; the working project (test, recorders, clip plans) is kept outside this repo.
-- Add `?layout=figure` to the URL for the clean card layout.
+- `explainers/daphnia-filter/` is live at **https://madbullahi.github.io/explainers/daphnia-filter/**: a side-view schematic of *Daphnia* filter feeding (legs beating, water drawn through the combs of legs 3 and 4 on the forward swing and pushed out on the back swing, the catch carried along the food groove to the mouth). Companion to the episode 3 reel. Model in `js/mechanisms/filter.js`.
+- Add `?layout=figure` to either URL for the clean card layout.
